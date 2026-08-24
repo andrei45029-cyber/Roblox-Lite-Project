@@ -1,0 +1,4 @@
+;!@Install@!UTF-8!
+Title="Roblox Lite Installer"
+RunProgram="setup.bat"
+;!@InstallEnd@!
